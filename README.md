@@ -129,6 +129,9 @@ Have more to add? [Create an issue!](https://github.com/hackforthesea/resources/
 - http://www.dupont.com/products-and-services/plastics-polymers-resins/thermoplastics/brands/delrin-acetal-resin.html
 - http://plasticworld.ca/store/index.php?main_page=product_info&products_id=41
 - http://www.novabraid.com/rope/spectec-12/
+- https://www.fiberopticlinks.com/tools/rov-tether-drag-calculator/
+- https://www.fiberopticlinks.com/tools/rov-battery-life-calculator/
+- https://www.fiberopticlinks.com/tools/fiber-length-calculator/
 
 #### Communications
 - https://www.metocean.com/shop/telematics/satellite-phones/
